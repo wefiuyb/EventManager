@@ -172,7 +172,7 @@ function Card(thisProps: CardConstructor) {
         favoriteHandler,
     } = thisProps;
     const dateObj = new Date(date);
-    const formatterOptions = {
+    const formatterOptions : Intl.DateTimeFormatOptions = {
         weekday: "long",
         year: "numeric",
         month: "long",
