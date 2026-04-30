@@ -7,7 +7,7 @@ npm i
 npm run dev
 ```
 Откройте [localhost:3000](http://localhost:3000/)
-Или откройте его на [github pages]()
+Или откройте его на [github pages](https://wefiuyb.github.io/EventManager)
 
 ## Описание решений
 В данном решении каждое мероприятие изображено в виде карточки, внутри которой отображена информация
