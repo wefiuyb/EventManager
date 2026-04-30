@@ -1,0 +1,166 @@
+.card{
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    min-width: 250px;
+    max-width: 25%;
+    min-height: 150px;
+    position: relative;
+    font-size: 18px;
+}
+
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+}
+
+.ghost-card{
+    --card-color: gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--card-color);
+    cursor: pointer;
+    border-color: var(--card-color);
+    border-style: dashed;
+    font-size: 26px;
+    text-align: center;
+}
+
+.ghost-card:hover{
+    --card-color: rgb(100, 100, 100);
+    border-style: solid;
+    
+}
+
+.card-control-buttons{
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 5px;
+    display: none;
+    gap: 5px;
+    width: min-content;
+}
+
+.card:hover .card-control-buttons{
+    display: flex;
+    
+}
+
+.card-control-buttons svg{
+    
+    width: 1.3em;
+    height: min-content;
+    
+    
+    cursor: pointer;
+}
+
+.card:not(.ghost-card):hover svg{
+    display: block;
+}
+
+.card-delete-icon svg:hover{
+    fill: rgba(255, 0, 0, 0.8);
+}
+
+.card-edit-icon svg:hover{
+    fill: rgba(0, 0, 255, 0.8);
+}
+
+
+.card-title{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+.card-description{
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    height: 2em;
+}
+
+.cards-filters{
+    display: flex;
+    padding: 10px;
+    flex-direction: row;
+}
+
+form.filters-form{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.cards-filters select,
+.cards-filters input{
+    font-size: 18px;
+    padding: 5px;
+}
+
+
+.cards-header{
+    font-size: 36px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.filters-title{
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+    padding: 5px 0 ;
+}
+
+.ghost-card-plus-sign{
+    width: 20%;
+    fill: currentColor;
+
+}
+
+.card-star-icon{
+    fill: currentColor;
+    border-radius: 50%;
+}
+
+.card-star-icon:hover,
+.card-star-icon.filled{
+    color: rgb(255, 255, 0);
+    background-color: skyblue;
+}
+
+.ghost-card-outer{
+    width: min-content;
+}
+
+.cards-download,
+.cards-upload{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    fill: currentColor;
+    color: skyblue;
+    border-radius: 10px;
+}
+
+.cards-download:hover,
+.cards-upload:hover{
+    background-color: skyblue;
+    color: white;
+}
+
+.cards-management-buttons{
+    display: flex;
+}
+
+.cards-wrapper{
+    width: 100%;
+    overflow: hidden;
+}

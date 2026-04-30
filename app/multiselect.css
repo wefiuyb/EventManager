@@ -1,0 +1,83 @@
+.multiselect{
+    border-radius: 10px;
+    position: relative;
+    width: max-content;
+    font-size: 18px;
+    
+}
+
+.multiselect-main-line{
+    display: flex;
+    padding: 5px;
+    gap: 5px;
+    border-radius: 5px;
+    min-width: 250px;
+    border: 1px solid black;
+    min-height: 2em;
+    cursor: pointer;
+    align-items: center;
+}
+
+
+.multiselect-placeholder{
+    color: gray;
+    line-height: 1em;
+    vertical-align: middle;
+}
+
+.multiselect-main-line-item-close{
+    padding: 0px 5px;
+    font-size: 1.5em;
+    line-height: 0.5em;
+    vertical-align: middle;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.multiselect-main-line-item-close:hover{
+    color: red;
+}
+
+.multiselect.open .multiselect-arrow{
+    transform: rotate(-135deg);
+}
+
+.multiselect-main-line-item{
+    border-radius: 5px;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+.multiselect-option, .multiselect-main-line-item, .multiselect-placeholder{
+    user-select: none;
+}
+
+.multiselect-option
+{
+    padding: 5px;
+    cursor: pointer;
+}
+
+.multiselect-option.selected{
+    background-color: rgba(135, 206, 250, 0.8);
+    color: black;
+    
+}
+
+.multiselect-options{
+    height: 0;
+    overflow: hidden;
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    
+}
+
+.multiselect.open .multiselect-options{
+    height: max-content;
+    border: 1px solid black;
+    
+}
